@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Signal Path IT Services</title>
+  <meta name="description" content="Signal Path IT Services — Managed IT, infrastructure, and continuity for small businesses." />
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background: #07121f; color: #eaf2ff;
+    }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 72px 20px; }
+    .brand { letter-spacing: .18em; font-weight: 700; font-size: 40px; text-transform: uppercase; }
+    .sub { margin-top: 10px; color: #b9c7d8; font-size: 18px; }
+    .pill {
+      display: inline-block; margin-top: 22px; padding: 10px 14px; border-radius: 999px;
+      border: 1px solid rgba(130, 230, 255, .35); color: #cfefff;
+      text-decoration: none;
+    }
+    .grid { display: grid; gap: 14px; margin-top: 42px; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
+    .card { padding: 16px; border-radius: 14px; background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.08); }
+    .card h3 { margin: 0 0 6px; font-size: 16px; }
+    .card p { margin: 0; color: #b9c7d8; font-size: 14px; line-height: 1.5; }
+    footer { margin-top: 52px; color: #93a7bf; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand">Signal Path</div>
+    <div class="sub">Managed IT • Infrastructure • Continuity</div>
+
+    <a class="pill" href="mailto:support@signalpathit.com">support@signalpathit.com</a>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Managed IT</h3>
+        <p>Patch management, endpoint protection, account hygiene, and stable day-to-day operations.</p>
+      </div>
+      <div class="card">
+        <h3>Infrastructure</h3>
+        <p>Networks, Wi-Fi, backups, and cloud services designed for clarity and uptime.</p>
+      </div>
+      <div class="card">
+        <h3>Continuity</h3>
+        <p>Monitoring, incident response, and recovery planning so your business keeps moving.</p>
+      </div>
+    </div>
+
+    <footer>
+      © <span id="y"></span> Signal Path IT Services
+    </footer>
+  </div>
+
+  <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+</body>
+</html>
